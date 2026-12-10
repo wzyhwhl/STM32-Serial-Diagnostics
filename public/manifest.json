@@ -1,0 +1,35 @@
+{
+  "name": "波特律动 串口助手",
+  "short_name": "串口助手",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff",
+  "description": "一个可以在浏览器中直接使用的串口助手。",
+  "icons": [
+    {
+      "src": "/串口助手_64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/串口助手.png",
+      "sizes": "1254x1254",
+      "type": "image/png"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "Webpage",
+      "url": "https://serial.keysking.com/"
+    },
+    {
+      "platform": "Github",
+      "url": "https://github.com/BaudDance/SerialAssistant/"
+    },
+    {
+      "platform": "Bilibili",
+      "url": "https://space.bilibili.com/6100925/"
+    }
+  ]
+}
